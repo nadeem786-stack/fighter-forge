@@ -14,7 +14,7 @@ export const siteConfig = {
   tagline: "BUILT FOR CHAMPIONS.",
   subTagline: "Premium Boxing Rings & MMA Cages built to BFI and World Boxing standards. Manufactured for fighters, gyms, and pro events with heavy-gauge steel, competition-grade padding, and direct factory pricing.",
   whatsappNumber: "+917838966576", // Official WhatsApp Number: +91 78389 66576
-  email: "sales@fighterforge.com",
+  email: "info@fighterforge.in",
   phoneDisplay: "+91 78389 66576",
   address: {
     line1: "Fighter Forge Manufacturing Arena",
@@ -24,10 +24,10 @@ export const siteConfig = {
     pin: "110020"
   },
   socials: {
-    instagram: "https://instagram.com/fighterforge",
+    instagram: "https://www.instagram.com/fighter_forge/",
     youtube: "https://youtube.com/@fighterforge",
     facebook: "https://facebook.com/fighterforge",
-    linkedin: "https://linkedin.com/company/fighterforge"
+    linkedin: "https://www.linkedin.com/company/fighter-forge/"
   },
   communityWhatsappGroup: "https://chat.whatsapp.com/invite/FighterForgeInsidersPlaceholder",
 
